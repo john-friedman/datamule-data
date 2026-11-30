@@ -4,51 +4,51 @@
         "success": true
     },
     "submissions_metadata": {
-        "last_run": "2026-11-29 17:28:55",
+        "last_run": "2026-11-30 21:59:58",
         "success": true
     },
     "tariffs_china_domestic": {
-        "last_run": "2026-11-29 17:23:15",
+        "last_run": "2026-11-30 21:53:43",
         "success": true
     },
     "tariffs_mexico_domestic": {
-        "last_run": "2026-11-29 17:23:15",
+        "last_run": "2026-11-30 21:53:44",
         "success": true
     },
     "tariffs_venezuela_domestic": {
-        "last_run": "2026-11-29 17:23:16",
+        "last_run": "2026-11-30 21:53:45",
         "success": true
     },
     "layoffs_domestic": {
-        "last_run": "2026-11-29 17:23:17",
+        "last_run": "2026-11-30 21:53:46",
         "success": true
     },
     "outsourcing_domestic": {
-        "last_run": "2026-11-29 17:23:17",
+        "last_run": "2026-11-30 21:53:47",
         "success": true
     },
     "consumer-confidence_domestic": {
-        "last_run": "2026-11-29 17:23:18",
+        "last_run": "2026-11-30 21:53:48",
         "success": true
     },
     "supplier-concentration_domestic": {
-        "last_run": "2026-11-29 17:23:18",
+        "last_run": "2026-11-30 21:53:49",
         "success": true
     },
     "dei_diversity_domestic": {
-        "last_run": "2026-11-29 17:23:21",
+        "last_run": "2026-11-30 21:53:52",
         "success": true
     },
     "dei_equity_domestic": {
-        "last_run": "2026-11-29 17:23:22",
+        "last_run": "2026-11-30 21:53:55",
         "success": true
     },
     "dei_inclusion_domestic": {
-        "last_run": "2026-11-29 17:23:24",
+        "last_run": "2026-11-30 21:53:57",
         "success": true
     },
     "esg_environmental_domestic": {
-        "last_run": "2026-11-29 17:23:28",
+        "last_run": "2026-11-30 21:54:02",
         "success": true
     },
     "esg_social_domestic": {
@@ -60,11 +60,11 @@
         "success": true
     },
     "war_russo-ukrainian_domestic": {
-        "last_run": "2026-11-29 17:23:34",
+        "last_run": "2026-11-30 21:54:08",
         "success": true
     },
     "war_israel-hamas_domestic": {
-        "last_run": "2026-11-29 17:23:35",
+        "last_run": "2026-11-30 21:54:09",
         "success": true
     },
     "war_syrian-civil_domestic": {
@@ -72,15 +72,15 @@
         "success": true
     },
     "war_russo-ukrainian_international": {
-        "last_run": "2026-11-29 17:23:36",
+        "last_run": "2026-11-30 21:54:11",
         "success": true
     },
     "war_israel-hamas_international": {
-        "last_run": "2026-11-29 17:23:36",
+        "last_run": "2026-11-30 21:54:12",
         "success": true
     },
     "war_syrian-civil_international": {
-        "last_run": "2026-11-29 17:23:37",
+        "last_run": "2026-11-30 21:54:12",
         "success": true
     },
     "terrorism_al-qaeda_domestic": {
@@ -88,23 +88,23 @@
         "success": true
     },
     "terrorism_al-qaeda_international": {
-        "last_run": "2026-11-29 17:23:38",
+        "last_run": "2026-11-30 21:54:13",
         "success": true
     },
     "terrorism_houthis_domestic": {
-        "last_run": "2026-11-29 17:23:39",
+        "last_run": "2026-11-30 21:54:14",
         "success": true
     },
     "terrorism_houthis_international": {
-        "last_run": "2026-11-29 17:23:39",
+        "last_run": "2026-11-30 21:54:15",
         "success": true
     },
     "terrorism_hezbollah_domestic": {
-        "last_run": "2026-11-29 17:23:40",
+        "last_run": "2026-11-30 21:54:16",
         "success": true
     },
     "terrorism_hezbollah_international": {
-        "last_run": "2026-11-29 17:23:40",
+        "last_run": "2026-11-30 21:54:16",
         "success": true
     },
     "terrorism_hamas_domestic": {
@@ -112,11 +112,11 @@
         "success": true
     },
     "terrorism_hamas_international": {
-        "last_run": "2026-11-29 17:23:41",
+        "last_run": "2026-11-30 21:54:18",
         "success": true
     },
     "terrorism_general-terrorism_domestic": {
-        "last_run": "2026-11-29 17:23:42",
+        "last_run": "2026-11-30 21:54:19",
         "success": true
     },
     "terrorism_general-terrorism_international": {
@@ -128,11 +128,11 @@
         "success": true
     },
     "space_satellite_domestic": {
-        "last_run": "2026-11-29 17:23:44",
+        "last_run": "2026-11-30 21:54:21",
         "success": true
     },
     "space_exploration_domestic": {
-        "last_run": "2026-11-29 17:23:45",
+        "last_run": "2026-11-30 21:54:23",
         "success": true
     },
     "space_commercial_domestic": {
@@ -140,87 +140,87 @@
         "success": true
     },
     "space_partnerships_domestic": {
-        "last_run": "2026-11-29 17:23:47",
+        "last_run": "2026-11-30 21:54:26",
         "success": true
     },
     "space_investment_domestic": {
-        "last_run": "2026-11-29 17:23:48",
+        "last_run": "2026-11-30 21:54:28",
         "success": true
     },
     "space_technology_domestic": {
-        "last_run": "2026-11-29 17:23:49",
+        "last_run": "2026-11-30 21:54:30",
         "success": true
     },
     "space_risks_domestic": {
-        "last_run": "2026-11-29 17:23:50",
+        "last_run": "2026-11-30 21:54:32",
         "success": true
     },
     "nuclear_power_domestic": {
-        "last_run": "2026-11-29 17:23:51",
+        "last_run": "2026-11-30 21:54:33",
         "success": true
     },
     "nuclear_fuel_domestic": {
-        "last_run": "2026-11-29 17:23:52",
+        "last_run": "2026-11-30 21:54:35",
         "success": true
     },
     "nuclear_technology_domestic": {
-        "last_run": "2026-11-29 17:23:53",
+        "last_run": "2026-11-30 21:54:37",
         "success": true
     },
     "nuclear_services_domestic": {
-        "last_run": "2026-11-29 17:23:54",
+        "last_run": "2026-11-30 21:54:38",
         "success": true
     },
     "nuclear_regulation_domestic": {
-        "last_run": "2026-11-29 17:23:55",
+        "last_run": "2026-11-30 21:54:40",
         "success": true
     },
     "nuclear_fusion_domestic": {
-        "last_run": "2026-11-29 17:23:55",
+        "last_run": "2026-11-30 21:54:42",
         "success": true
     },
     "nuclear_risk_domestic": {
-        "last_run": "2026-11-29 17:23:56",
+        "last_run": "2026-11-30 21:54:43",
         "success": true
     },
     "nuclear_research_domestic": {
-        "last_run": "2026-11-29 17:23:57",
+        "last_run": "2026-11-30 21:54:45",
         "success": true
     },
     "sovereign-crisis_domestic": {
-        "last_run": "2026-11-29 17:23:58",
+        "last_run": "2026-11-30 21:54:46",
         "success": true
     },
     "political-stability_domestic": {
-        "last_run": "2026-11-29 17:23:59",
+        "last_run": "2026-11-30 21:54:46",
         "success": true
     },
     "tariffs_canada_international": {
-        "last_run": "2026-11-29 17:23:59",
+        "last_run": "2026-11-30 21:54:47",
         "success": true
     },
     "tariffs_china_international": {
-        "last_run": "2026-11-29 17:24:00",
+        "last_run": "2026-11-30 21:54:48",
         "success": true
     },
     "tariffs_mexico_international": {
-        "last_run": "2026-11-29 17:24:00",
+        "last_run": "2026-11-30 21:54:49",
         "success": true
     },
     "tariffs_venezuela_international": {
-        "last_run": "2026-11-29 17:24:01",
+        "last_run": "2026-11-30 21:54:50",
         "success": true
     },
     "layoffs_international": {
-        "last_run": "2026-11-29 17:24:01",
+        "last_run": "2026-11-30 21:54:50",
         "success": true
     },
     "outsourcing_international": {
-        "last_run": "2026-11-29 17:24:01",
+        "last_run": "2026-11-30 21:54:51",
         "success": true
     },
     "consumer-confidence_international": {
-        "last_run": "2026-11-29 17:24:02",
+        "last_run": "2026-11-30 21:54:52",
         "success": true
     },
     "supplier-concentration_international": {
@@ -228,15 +228,15 @@
         "success": true
     },
     "dei_diversity_international": {
-        "last_run": "2026-11-29 17:24:04",
+        "last_run": "2026-11-30 21:54:57",
         "success": true
     },
     "dei_equity_international": {
-        "last_run": "2026-11-29 17:24:05",
+        "last_run": "2026-11-30 21:54:58",
         "success": true
     },
     "dei_inclusion_international": {
-        "last_run": "2026-11-29 17:24:07",
+        "last_run": "2026-11-30 21:55:01",
         "success": true
     },
     "esg_environmental_international": {
@@ -244,7 +244,7 @@
         "success": true
     },
     "esg_social_international": {
-        "last_run": "2026-11-29 17:24:11",
+        "last_run": "2026-11-30 21:55:04",
         "success": true
     },
     "esg_governance_international": {
@@ -252,11 +252,11 @@
         "success": true
     },
     "space_launch_international": {
-        "last_run": "2026-11-29 17:24:15",
+        "last_run": "2026-11-30 21:55:07",
         "success": true
     },
     "space_satellite_international": {
-        "last_run": "2026-11-29 17:24:16",
+        "last_run": "2026-11-30 21:55:09",
         "success": true
     },
     "ipo_domestic_us": {
@@ -264,7 +264,7 @@
         "success": true
     },
     "ipo_international_us": {
-        "last_run": "2026-11-29 17:24:42",
+        "last_run": "2026-11-30 21:55:30",
         "success": true
     },
     "ipo_domestic_eu": {
@@ -280,43 +280,43 @@
         "success": true
     },
     "ipo_international_cn": {
-        "last_run": "2026-11-29 17:25:10",
+        "last_run": "2026-11-30 21:55:54",
         "success": true
     },
     "explosive-materials_ammonium-nitrate_domestic": {
-        "last_run": "2026-11-29 17:25:10",
+        "last_run": "2026-11-30 21:55:54",
         "success": true
     },
     "explosive-materials_ammonium-nitrate_intl": {
-        "last_run": "2026-11-29 17:25:11",
+        "last_run": "2026-11-30 21:55:55",
         "success": true
     },
     "explosive-materials_sodium-nitrate_domestic": {
-        "last_run": "2026-11-29 17:25:11",
+        "last_run": "2026-11-30 21:55:56",
         "success": true
     },
     "explosive-materials_sodium-nitrate_intl": {
-        "last_run": "2026-11-29 17:25:12",
+        "last_run": "2026-11-30 21:55:57",
         "success": true
     },
     "explosive-materials_potassium-nitrate_domestic": {
-        "last_run": "2026-11-29 17:25:12",
+        "last_run": "2026-11-30 21:55:58",
         "success": true
     },
     "explosive-materials_potassium-nitrate_intl": {
-        "last_run": "2026-11-29 17:25:13",
+        "last_run": "2026-11-30 21:55:58",
         "success": true
     },
     "metals_aluminum_domestic": {
-        "last_run": "2026-11-29 17:25:14",
+        "last_run": "2026-11-30 21:55:59",
         "success": true
     },
     "metals_aluminum_intl": {
-        "last_run": "2026-11-29 17:25:15",
+        "last_run": "2026-11-30 21:56:00",
         "success": true
     },
     "metals_nickel_domestic": {
-        "last_run": "2026-11-29 17:25:15",
+        "last_run": "2026-11-30 21:56:01",
         "success": true
     },
     "metals_nickel_intl": {
@@ -324,163 +324,163 @@
         "success": true
     },
     "metals_titanium_domestic": {
-        "last_run": "2026-11-29 17:25:18",
+        "last_run": "2026-11-30 21:56:02",
         "success": true
     },
     "metals_titanium_intl": {
-        "last_run": "2026-11-29 17:25:18",
+        "last_run": "2026-11-30 21:56:03",
         "success": true
     },
     "metals_copper_domestic": {
-        "last_run": "2026-11-29 17:25:19",
+        "last_run": "2026-11-30 21:56:04",
         "success": true
     },
     "metals_copper_intl": {
-        "last_run": "2026-11-29 17:25:21",
+        "last_run": "2026-11-30 21:56:05",
         "success": true
     },
     "semiconductor-materials_silicon_domestic": {
-        "last_run": "2026-11-29 17:25:21",
+        "last_run": "2026-11-30 21:56:07",
         "success": true
     },
     "semiconductor-materials_silicon_intl": {
-        "last_run": "2026-11-29 17:25:22",
+        "last_run": "2026-11-30 21:56:08",
         "success": true
     },
     "semiconductor-materials_gallium_domestic": {
-        "last_run": "2026-11-29 17:25:23",
+        "last_run": "2026-11-30 21:56:09",
         "success": true
     },
     "semiconductor-materials_gallium_intl": {
-        "last_run": "2026-11-29 17:25:24",
+        "last_run": "2026-11-30 21:56:10",
         "success": true
     },
     "semiconductor-materials_germanium_domestic": {
-        "last_run": "2026-11-29 17:25:25",
+        "last_run": "2026-11-30 21:56:10",
         "success": true
     },
     "semiconductor-materials_germanium_intl": {
-        "last_run": "2026-11-29 17:25:26",
+        "last_run": "2026-11-30 21:56:12",
         "success": true
     },
     "semiconductor-materials_indium_domestic": {
-        "last_run": "2026-11-29 17:25:26",
+        "last_run": "2026-11-30 21:56:13",
         "success": true
     },
     "semiconductor-materials_indium_intl": {
-        "last_run": "2026-11-29 17:25:27",
+        "last_run": "2026-11-30 21:56:13",
         "success": true
     },
     "propellant-components_nitric-acid_domestic": {
-        "last_run": "2026-11-29 17:25:29",
+        "last_run": "2026-11-30 21:56:14",
         "success": true
     },
     "propellant-components_nitric-acid_intl": {
-        "last_run": "2026-11-29 17:25:29",
+        "last_run": "2026-11-30 21:56:15",
         "success": true
     },
     "propellant-components_hydrogen-peroxide_domestic": {
-        "last_run": "2026-11-29 17:25:30",
+        "last_run": "2026-11-30 21:56:16",
         "success": true
     },
     "propellant-components_hydrogen-peroxide_intl": {
-        "last_run": "2026-11-29 17:25:31",
+        "last_run": "2026-11-30 21:56:17",
         "success": true
     },
     "propellant-components_hydrazine_domestic": {
-        "last_run": "2026-11-29 17:25:32",
+        "last_run": "2026-11-30 21:56:18",
         "success": true
     },
     "propellant-components_hydrazine_intl": {
-        "last_run": "2026-11-29 17:25:33",
+        "last_run": "2026-11-30 21:56:19",
         "success": true
     },
     "propellant-components_kerosene_domestic": {
-        "last_run": "2026-11-28 17:20:10",
+        "last_run": "2026-11-30 21:56:19",
         "success": true
     },
     "propellant-components_kerosene_intl": {
-        "last_run": "2026-11-28 17:20:11",
+        "last_run": "2026-11-30 21:56:20",
         "success": true
     },
     "raw-materials_graphite_domestic": {
-        "last_run": "2026-11-29 17:25:34",
+        "last_run": "2026-11-30 21:56:21",
         "success": true
     },
     "raw-materials_graphite_intl": {
-        "last_run": "2026-11-29 17:25:35",
+        "last_run": "2026-11-30 21:56:22",
         "success": true
     },
     "raw-materials_carbon-fiber_domestic": {
-        "last_run": "2026-11-29 17:25:37",
+        "last_run": "2026-11-30 21:56:23",
         "success": true
     },
     "raw-materials_carbon-fiber_intl": {
-        "last_run": "2026-11-29 17:25:38",
+        "last_run": "2026-11-30 21:56:24",
         "success": true
     },
     "raw-materials_tungsten_domestic": {
-        "last_run": "2026-11-29 17:25:38",
+        "last_run": "2026-11-30 21:56:25",
         "success": true
     },
     "raw-materials_tungsten_intl": {
-        "last_run": "2026-11-29 17:25:39",
+        "last_run": "2026-11-30 21:56:26",
         "success": true
     },
     "raw-materials_magnesium_domestic": {
-        "last_run": "2026-11-29 17:25:39",
+        "last_run": "2026-11-30 21:56:27",
         "success": true
     },
     "raw-materials_magnesium_intl": {
-        "last_run": "2026-11-29 17:25:40",
+        "last_run": "2026-11-30 21:56:27",
         "success": true
     },
     "raw-materials_lithium_domestic": {
-        "last_run": "2026-11-29 17:25:40",
+        "last_run": "2026-11-30 21:56:28",
         "success": true
     },
     "raw-materials_lithium_intl": {
-        "last_run": "2026-11-29 17:25:41",
+        "last_run": "2026-11-30 21:56:29",
         "success": true
     },
     "electronic-components_microchips_domestic": {
-        "last_run": "2026-11-29 17:25:41",
+        "last_run": "2026-11-30 21:56:30",
         "success": true
     },
     "electronic-components_microchips_intl": {
-        "last_run": "2026-11-29 17:25:42",
+        "last_run": "2026-11-30 21:56:31",
         "success": true
     },
     "electronic-components_circuit-boards_domestic": {
-        "last_run": "2026-11-29 17:25:42",
+        "last_run": "2026-11-30 21:56:32",
         "success": true
     },
     "electronic-components_circuit-boards_intl": {
-        "last_run": "2026-11-29 17:25:43",
+        "last_run": "2026-11-30 21:56:33",
         "success": true
     },
     "electronic-components_capacitors_domestic": {
-        "last_run": "2026-11-29 17:25:43",
+        "last_run": "2026-11-30 21:56:34",
         "success": true
     },
     "electronic-components_capacitors_intl": {
-        "last_run": "2026-11-29 17:25:44",
+        "last_run": "2026-11-30 21:56:35",
         "success": true
     },
     "electronic-components_resistors_domestic": {
-        "last_run": "2026-11-29 17:25:44",
+        "last_run": "2026-11-30 21:56:36",
         "success": true
     },
     "electronic-components_resistors_intl": {
-        "last_run": "2026-11-29 17:25:45",
+        "last_run": "2026-11-30 21:56:36",
         "success": true
     },
     "electronic-components_transistors_domestic": {
-        "last_run": "2026-11-29 17:25:45",
+        "last_run": "2026-11-30 21:56:38",
         "success": true
     },
     "electronic-components_transistors_intl": {
-        "last_run": "2026-11-29 17:25:45",
+        "last_run": "2026-11-30 21:56:38",
         "success": true
     },
     "chemicals_industrial-solvents_domestic": {
@@ -488,307 +488,307 @@
         "success": true
     },
     "chemicals_industrial-solvents_intl": {
-        "last_run": "2026-11-29 17:25:46",
+        "last_run": "2026-11-30 21:56:40",
         "success": true
     },
     "chemicals_adhesives_domestic": {
-        "last_run": "2026-11-29 17:25:47",
+        "last_run": "2026-11-30 21:56:41",
         "success": true
     },
     "chemicals_adhesives_intl": {
-        "last_run": "2026-11-29 17:25:47",
+        "last_run": "2026-11-30 21:56:42",
         "success": true
     },
     "chemicals_specialty-lubricants_domestic": {
-        "last_run": "2026-11-29 17:25:48",
+        "last_run": "2026-11-30 21:56:43",
         "success": true
     },
     "chemicals_specialty-lubricants_intl": {
-        "last_run": "2026-11-29 17:25:48",
+        "last_run": "2026-11-30 21:56:43",
         "success": true
     },
     "chemicals_paint-additives_domestic": {
-        "last_run": "2026-11-29 17:25:49",
+        "last_run": "2026-11-30 21:56:44",
         "success": true
     },
     "chemicals_paint-additives_intl": {
-        "last_run": "2026-11-29 17:25:49",
+        "last_run": "2026-11-30 21:56:45",
         "success": true
     },
     "chemicals_polymer-precursors_domestic": {
-        "last_run": "2026-11-29 17:25:50",
+        "last_run": "2026-11-30 21:56:46",
         "success": true
     },
     "chemicals_polymer-precursors_intl": {
-        "last_run": "2026-11-29 17:25:50",
+        "last_run": "2026-11-30 21:56:46",
         "success": true
     },
     "supply-chain_constraints_domestic": {
-        "last_run": "2026-11-29 17:25:51",
+        "last_run": "2026-11-30 21:56:47",
         "success": true
     },
     "supply-chain_constraints_intl": {
-        "last_run": "2026-11-29 17:25:51",
+        "last_run": "2026-11-30 21:56:48",
         "success": true
     },
     "military-equipment_main-battle-tank_domestic": {
-        "last_run": "2026-11-29 17:25:52",
+        "last_run": "2026-11-30 21:56:49",
         "success": true
     },
     "military-equipment_main-battle-tank_intl": {
-        "last_run": "2026-11-29 17:25:52",
+        "last_run": "2026-11-30 21:56:49",
         "success": true
     },
     "military-equipment_electronic-warfare_domestic": {
-        "last_run": "2026-11-29 17:25:53",
+        "last_run": "2026-11-30 21:56:50",
         "success": true
     },
     "military-equipment_electronic-warfare_intl": {
-        "last_run": "2026-11-29 17:25:53",
+        "last_run": "2026-11-30 21:56:51",
         "success": true
     },
     "military-equipment_uav-drone_domestic": {
-        "last_run": "2026-11-29 17:25:54",
+        "last_run": "2026-11-30 21:56:52",
         "success": true
     },
     "military-equipment_uav-drone_intl": {
-        "last_run": "2026-11-29 17:25:54",
+        "last_run": "2026-11-30 21:56:52",
         "success": true
     },
     "military-equipment_aircraft_domestic": {
-        "last_run": "2026-11-29 17:25:55",
+        "last_run": "2026-11-30 21:56:54",
         "success": true
     },
     "military-equipment_aircraft_intl": {
-        "last_run": "2026-11-29 17:25:55",
+        "last_run": "2026-11-30 21:56:54",
         "success": true
     },
     "military-equipment_aircraft-f35_domestic": {
-        "last_run": "2026-11-29 17:25:56",
+        "last_run": "2026-11-30 21:56:55",
         "success": true
     },
     "military-equipment_aircraft-f35_intl": {
-        "last_run": "2026-11-29 17:25:56",
+        "last_run": "2026-11-30 21:56:56",
         "success": true
     },
     "military-equipment_aircraft-f16_domestic": {
-        "last_run": "2026-11-29 17:25:57",
+        "last_run": "2026-11-30 21:56:56",
         "success": true
     },
     "military-equipment_aircraft-f16_intl": {
-        "last_run": "2026-11-29 17:25:57",
+        "last_run": "2026-11-30 21:56:57",
         "success": true
     },
     "military-equipment_aircraft-c130j_domestic": {
-        "last_run": "2026-11-29 17:25:58",
+        "last_run": "2026-11-30 21:56:57",
         "success": true
     },
     "military-equipment_aircraft-c130j_intl": {
-        "last_run": "2026-11-29 17:25:58",
+        "last_run": "2026-11-30 21:56:58",
         "success": true
     },
     "military-equipment_helicopter-ah64_domestic": {
-        "last_run": "2026-11-29 17:25:58",
+        "last_run": "2026-11-30 21:56:58",
         "success": true
     },
     "military-equipment_helicopter-ah64_intl": {
-        "last_run": "2026-11-29 17:25:59",
+        "last_run": "2026-11-30 21:56:59",
         "success": true
     },
     "military-equipment_helicopter-ch47_domestic": {
-        "last_run": "2026-11-29 17:25:59",
+        "last_run": "2026-11-30 21:56:59",
         "success": true
     },
     "military-equipment_helicopter-ch47_intl": {
-        "last_run": "2026-11-29 17:26:00",
+        "last_run": "2026-11-30 21:57:00",
         "success": true
     },
     "military-equipment_ammunition-40mm_domestic": {
-        "last_run": "2026-11-29 17:26:00",
+        "last_run": "2026-11-30 21:57:01",
         "success": true
     },
     "military-equipment_ammunition-40mm_intl": {
-        "last_run": "2026-11-29 17:26:01",
+        "last_run": "2026-11-30 21:57:02",
         "success": true
     },
     "military-equipment_ammunition-12gauge_domestic": {
-        "last_run": "2026-11-29 17:26:01",
+        "last_run": "2026-11-30 21:57:02",
         "success": true
     },
     "military-equipment_ammunition-12gauge_intl": {
-        "last_run": "2026-11-29 17:26:02",
+        "last_run": "2026-11-30 21:57:03",
         "success": true
     },
     "health_alzheimer_domestic": {
-        "last_run": "2026-11-29 17:26:02",
+        "last_run": "2026-11-30 21:57:04",
         "success": true
     },
     "health_obesity_domestic": {
-        "last_run": "2026-11-29 17:26:03",
+        "last_run": "2026-11-30 21:57:04",
         "success": true
     },
     "health_nash_domestic": {
-        "last_run": "2026-11-29 17:26:03",
+        "last_run": "2026-11-30 21:57:06",
         "success": true
     },
     "health_ptsd_domestic": {
-        "last_run": "2026-11-29 17:26:04",
+        "last_run": "2026-11-30 21:57:06",
         "success": true
     },
     "health_alzheimer_international": {
-        "last_run": "2026-11-29 17:26:04",
+        "last_run": "2026-11-30 21:57:07",
         "success": true
     },
     "health_obesity_international": {
-        "last_run": "2026-11-29 17:26:05",
+        "last_run": "2026-11-30 21:57:08",
         "success": true
     },
     "health_nash_international": {
-        "last_run": "2026-11-29 17:26:05",
+        "last_run": "2026-11-30 21:57:09",
         "success": true
     },
     "health_ptsd_international": {
-        "last_run": "2026-11-29 17:26:06",
+        "last_run": "2026-11-30 21:57:09",
         "success": true
     },
     "pandemic_general_domestic": {
-        "last_run": "2026-11-29 17:26:08",
+        "last_run": "2026-11-30 21:57:11",
         "success": true
     },
     "pandemic_covid-19_domestic": {
-        "last_run": "2026-11-29 17:26:09",
+        "last_run": "2026-11-30 21:57:13",
         "success": true
     },
     "health_h1n1-swine_domestic": {
-        "last_run": "2026-11-29 17:26:10",
+        "last_run": "2026-11-30 21:57:14",
         "success": true
     },
     "health_mpox_domestic": {
-        "last_run": "2026-11-29 17:26:11",
+        "last_run": "2026-11-30 21:57:15",
         "success": true
     },
     "health_zika_domestic": {
-        "last_run": "2026-11-29 17:26:11",
+        "last_run": "2026-11-30 21:57:16",
         "success": true
     },
     "health_h5n1-avian_domestic": {
-        "last_run": "2026-11-29 17:26:12",
+        "last_run": "2026-11-30 21:57:17",
         "success": true
     },
     "pandemic_general_international": {
-        "last_run": "2026-11-29 17:26:13",
+        "last_run": "2026-11-30 21:57:18",
         "success": true
     },
     "pandemic_covid-19_international": {
-        "last_run": "2026-11-29 17:26:14",
+        "last_run": "2026-11-30 21:57:19",
         "success": true
     },
     "health_h1n1-swine_international": {
-        "last_run": "2026-11-29 17:26:15",
+        "last_run": "2026-11-30 21:57:19",
         "success": true
     },
     "health_mpox_international": {
-        "last_run": "2026-11-29 17:26:16",
+        "last_run": "2026-11-30 21:57:20",
         "success": true
     },
     "health_zika_international": {
-        "last_run": "2026-11-29 17:26:16",
+        "last_run": "2026-11-30 21:57:21",
         "success": true
     },
     "health_h5n1-avian_international": {
-        "last_run": "2026-11-29 17:26:17",
+        "last_run": "2026-11-30 21:57:22",
         "success": true
     },
     "health-research_ai_domestic": {
-        "last_run": "2026-11-29 17:26:18",
+        "last_run": "2026-11-30 21:57:22",
         "success": true
     },
     "health-research_ai_international": {
-        "last_run": "2026-11-29 17:26:19",
+        "last_run": "2026-11-30 21:57:23",
         "success": true
     },
     "llm_general_domestic": {
-        "last_run": "2026-11-29 17:26:23",
+        "last_run": "2026-11-30 21:57:28",
         "success": true
     },
     "llm_openai_domestic": {
-        "last_run": "2026-11-29 17:26:24",
+        "last_run": "2026-11-30 21:57:30",
         "success": true
     },
     "llm_anthropic_domestic": {
-        "last_run": "2026-11-29 17:26:25",
+        "last_run": "2026-11-30 21:57:31",
         "success": true
     },
     "llm_google_domestic": {
-        "last_run": "2026-11-29 17:26:27",
+        "last_run": "2026-11-30 21:57:34",
         "success": true
     },
     "llm_general_international": {
-        "last_run": "2026-11-29 17:26:28",
+        "last_run": "2026-11-30 21:57:34",
         "success": true
     },
     "llm_openai_international": {
-        "last_run": "2026-11-29 17:26:28",
+        "last_run": "2026-11-30 21:57:36",
         "success": true
     },
     "llm_anthropic_international": {
-        "last_run": "2026-11-29 17:26:29",
+        "last_run": "2026-11-30 21:57:37",
         "success": true
     },
     "llm_google_international": {
-        "last_run": "2026-11-29 17:26:31",
+        "last_run": "2026-11-30 21:57:39",
         "success": true
     },
     "health-research_orphan-drug_domestic": {
-        "last_run": "2026-11-29 17:26:19",
+        "last_run": "2026-11-30 21:57:24",
         "success": true
     },
     "health-research_orphan-drug_international": {
-        "last_run": "2026-11-29 17:26:20",
+        "last_run": "2026-11-30 21:57:24",
         "success": true
     },
     "health-research_genomic_domestic": {
-        "last_run": "2026-11-29 17:26:20",
+        "last_run": "2026-11-30 21:57:25",
         "success": true
     },
     "health-research_genomic_international": {
-        "last_run": "2026-11-29 17:26:21",
+        "last_run": "2026-11-30 21:57:26",
         "success": true
     },
     "health-research_healthcare-blockchain_domestic": {
-        "last_run": "2026-11-29 17:26:22",
+        "last_run": "2026-11-30 21:57:27",
         "success": true
     },
     "health-research_healthcare-blockchain_international": {
-        "last_run": "2026-11-29 17:26:22",
+        "last_run": "2026-11-30 21:57:27",
         "success": true
     },
     "bitcoin_adoption_domestic": {
-        "last_run": "2026-11-29 17:26:31",
+        "last_run": "2026-11-30 21:57:40",
         "success": true
     },
     "bitcoin_holdings_domestic": {
-        "last_run": "2026-11-29 17:26:32",
+        "last_run": "2026-11-30 21:57:41",
         "success": true
     },
     "bitcoin_mining_domestic": {
-        "last_run": "2026-11-29 17:26:32",
+        "last_run": "2026-11-30 21:57:42",
         "success": true
     },
     "bitcoin_investment_domestic": {
-        "last_run": "2026-11-29 17:26:33",
+        "last_run": "2026-11-30 21:57:43",
         "success": true
     },
     "bitcoin_risk_domestic": {
-        "last_run": "2026-11-29 17:26:33",
+        "last_run": "2026-11-30 21:57:44",
         "success": true
     },
     "ethereum_adoption_domestic": {
-        "last_run": "2026-11-29 17:26:34",
+        "last_run": "2026-11-30 21:57:44",
         "success": true
     },
     "ethereum_development_domestic": {
-        "last_run": "2026-11-29 17:26:34",
+        "last_run": "2026-11-30 21:57:45",
         "success": true
     },
     "ethereum_risk_domestic": {
@@ -796,23 +796,23 @@
         "success": true
     },
     "stablecoin_adoption_domestic": {
-        "last_run": "2026-11-29 17:26:35",
+        "last_run": "2026-11-30 21:57:46",
         "success": true
     },
     "stablecoin_regulatory_domestic": {
-        "last_run": "2026-11-29 17:26:35",
+        "last_run": "2026-11-30 21:57:47",
         "success": true
     },
     "stablecoin_risk_domestic": {
-        "last_run": "2026-11-29 17:26:36",
+        "last_run": "2026-11-30 21:57:48",
         "success": true
     },
     "defi_adoption_domestic": {
-        "last_run": "2026-11-29 17:26:36",
+        "last_run": "2026-11-30 21:57:49",
         "success": true
     },
     "defi_protocols_domestic": {
-        "last_run": "2026-11-29 17:26:37",
+        "last_run": "2026-11-30 21:57:50",
         "success": true
     },
     "defi_risk_domestic": {
@@ -820,15 +820,15 @@
         "success": true
     },
     "nft_adoption_domestic": {
-        "last_run": "2026-11-29 17:26:38",
+        "last_run": "2026-11-30 21:57:51",
         "success": true
     },
     "nft_marketplace_domestic": {
-        "last_run": "2026-11-29 17:26:39",
+        "last_run": "2026-11-30 21:57:52",
         "success": true
     },
     "nft_risk_domestic": {
-        "last_run": "2026-11-29 17:26:39",
+        "last_run": "2026-11-30 21:57:52",
         "success": true
     }
 }

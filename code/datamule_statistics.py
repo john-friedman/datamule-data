@@ -7,11 +7,12 @@ import gzip
 import json
 import shutil
 import tempfile
+import time
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
 import polars as pl
-from datamulehub import databases
+from datamulehub import cloud, databases
 
 
 EASTERN = ZoneInfo("America/New_York")
@@ -146,110 +147,29 @@ JOIN sec_submission_details_table d
   ON acc = d.accessionnumber
 ORDER BY 1, 2, 3, 4, 5
 """
-SIGNATURE_SQL = """
-SELECT accessionnumber, filingdate, name
-FROM (
-    SELECT accessionnumber, filingdate, signature AS name
-    FROM "schedule_13d_signature_person"
-    WHERE signature IS NOT NULL
+SIGNATURE_SOURCES = (
+    ("schedule_13d_signature_person", "signature"),
+    ("345_owner_signature", "signaturename"),
+    ("schedule_13g_signature_information", "signaturereportingpersonname"),
+    ("c_signature_person", "personsignature"),
+    ("c_tr_signature_person", "personsignature"),
+    ("13fhr", "signaturename"),
+    ("d", "signaturename"),
+    ("25_nse", "signaturename"),
+    ("ncr", "signaturename"),
+    ("ma", "signername"),
+    ("ma_w", "signername"),
+    ("sbse_c", "signername"),
+    ("x_17a_5", "signpersonname"),
+    ("n_mfp12", "nameofsigningofficer"),
+    ("n_mfp3", "nameofsigningofficer"),
+    ("n_cen", "registrantsignedname"),
+    ("nport_p", "signername"),
+    ("ta_1", "signaturename"),
+    ("ta_2", "signaturename"),
+    ("ta_w", "signaturename"),
+)
 
-    UNION ALL
-    SELECT accessionnumber, filingdate, signaturename
-    FROM "345_owner_signature"
-    WHERE signaturename IS NOT NULL
-
-    UNION ALL
-    SELECT accessionnumber, filingdate, signaturereportingpersonname
-    FROM "schedule_13g_signature_information"
-    WHERE signaturereportingpersonname IS NOT NULL
-
-    UNION ALL
-    SELECT accessionnumber, filingdate, personsignature
-    FROM "c_signature_person"
-    WHERE personsignature IS NOT NULL
-
-    UNION ALL
-    SELECT accessionnumber, filingdate, personsignature
-    FROM "c_tr_signature_person"
-    WHERE personsignature IS NOT NULL
-
-    UNION ALL
-    SELECT accessionnumber, filingdate, signaturename
-    FROM "13fhr"
-    WHERE signaturename IS NOT NULL
-
-    UNION ALL
-    SELECT accessionnumber, filingdate, signaturename
-    FROM "d"
-    WHERE signaturename IS NOT NULL
-
-    UNION ALL
-    SELECT accessionnumber, filingdate, signaturename
-    FROM "25_nse"
-    WHERE signaturename IS NOT NULL
-
-    UNION ALL
-    SELECT accessionnumber, filingdate, signaturename
-    FROM "ncr"
-    WHERE signaturename IS NOT NULL
-
-    UNION ALL
-    SELECT accessionnumber, filingdate, signername
-    FROM "ma"
-    WHERE signername IS NOT NULL
-
-    UNION ALL
-    SELECT accessionnumber, filingdate, signername
-    FROM "ma_w"
-    WHERE signername IS NOT NULL
-
-    UNION ALL
-    SELECT accessionnumber, filingdate, signername
-    FROM "sbse_c"
-    WHERE signername IS NOT NULL
-
-    UNION ALL
-    SELECT accessionnumber, filingdate, signpersonname
-    FROM "x_17a_5"
-    WHERE signpersonname IS NOT NULL
-
-    UNION ALL
-    SELECT accessionnumber, filingdate, nameofsigningofficer
-    FROM "n_mfp12"
-    WHERE nameofsigningofficer IS NOT NULL
-
-    UNION ALL
-    SELECT accessionnumber, filingdate, nameofsigningofficer
-    FROM "n_mfp3"
-    WHERE nameofsigningofficer IS NOT NULL
-
-    UNION ALL
-    SELECT accessionnumber, filingdate, registrantsignedname
-    FROM "n_cen"
-    WHERE registrantsignedname IS NOT NULL
-
-    UNION ALL
-    SELECT accessionnumber, filingdate, signername
-    FROM "nport_p"
-    WHERE signername IS NOT NULL
-
-    UNION ALL
-    SELECT accessionnumber, filingdate, signaturename
-    FROM "ta_1"
-    WHERE signaturename IS NOT NULL
-
-    UNION ALL
-    SELECT accessionnumber, filingdate, signaturename
-    FROM "ta_2"
-    WHERE signaturename IS NOT NULL
-
-    UNION ALL
-    SELECT accessionnumber, filingdate, signaturename
-    FROM "ta_w"
-    WHERE signaturename IS NOT NULL
-) signers
-WHERE filingdate >= CAST(date_add('year', -5, current_date) AS VARCHAR)
-"""
 COMMISSIONS_SQL = """
 SELECT
     accessionnumber,
@@ -316,6 +236,44 @@ WHERE acquiringseriesid IS NOT NULL
   AND targetseriesid IS NOT NULL
   AND targetseriesname IS NOT NULL
 """
+
+
+def query_with_snapshot_retries(sql, output_dir):
+    for attempt in range(4):
+        try:
+            return databases.query(sql, output_dir=output_dir)
+        except cloud.ApiError as exc:
+            snapshot_error = (
+                exc.status == 502
+                and exc.job_id is None
+                and "Could not read dataset snapshot metadata for " in str(exc)
+                and "(403)" in str(exc)
+            )
+            if not snapshot_error or attempt == 3:
+                raise
+            delay = 2 ** attempt
+            print(f"Snapshot metadata lookup failed; retrying in {delay}s: {exc}", flush=True)
+            time.sleep(delay)
+
+
+def query_signature_files(query, output_dir: Path) -> list[str]:
+    files = []
+    for table, column in SIGNATURE_SOURCES:
+        result = query(
+            f"""
+            SELECT accessionnumber, filingdate, {column} AS name
+            FROM "{table}"
+            WHERE {column} IS NOT NULL
+              AND filingdate >= CAST(date_add('year', -5, current_date) AS VARCHAR)
+            """,
+            output_dir=output_dir / table,
+        )
+        # An individual source can legitimately have no recent signatures.
+        if result.get("files"):
+            files.extend(result_files(result, f"signatures from {table}"))
+    if not files:
+        raise ValueError("The signature queries returned no Parquet files")
+    return files
 
 
 def result_files(result: dict, name: str) -> list[str]:
@@ -510,7 +468,7 @@ def write_filer_agent_parquets(files: list[str], destination: Path, metadata_dir
     return outputs
 
 
-def generate(output_dir: Path = DEFAULT_OUTPUT_DIR, query=databases.query, metadata_dir: Path | None = None) -> None:
+def generate(output_dir: Path = DEFAULT_OUTPUT_DIR, query=query_with_snapshot_retries, metadata_dir: Path | None = None) -> None:
     output_dir = output_dir.resolve()
     filing_types_dir = output_dir.parent / "sec-filing-types"
     signature_dir = output_dir.parent / "sec-signature-search"
@@ -585,8 +543,7 @@ def generate(output_dir: Path = DEFAULT_OUTPUT_DIR, query=databases.query, metad
         )
         filing_types_files = result_files(filing_types_result, "filing types")
 
-        signature_result = query(SIGNATURE_SQL, output_dir=temporary / "all_signers")
-        signature_files = result_files(signature_result, "signatures")
+        signature_files = query_signature_files(query, temporary / "all_signers")
 
         commissions_result = query(
             COMMISSIONS_SQL, output_dir=temporary / "finders_and_commissions"
